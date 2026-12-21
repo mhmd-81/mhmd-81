@@ -1,92 +1,97 @@
-<h1 align="center">Hi, I'm Mohammad Amin Alemohammad 👋</h1>
+<h1 align="center">Hi, I'm Mohammad 👋</h1>
 
 <h3 align="center">AI/ML Engineer | NLP | MLOps | Machine Learning Research</h3>
 
 <p align="center">
-  Building intelligent systems, developing machine learning pipelines, and exploring practical AI research.
+  Building practical machine learning systems, NLP applications, and reliable ML pipelines.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aminalemohammad/">LinkedIn</a> •
-  <a href="https://www.researchgate.net/profile/Mohammad-Alemohammad">ResearchGate</a> •
-  <a href="https://github.com/mhmd-81">GitHub</a>
+  <a href="https://github.com/mhmd-81">
+    <img src="https://img.shields.io/badge/GitHub-mhmd--81-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm an AI/ML Engineer interested in building practical machine learning systems, NLP applications, and scalable ML infrastructure.
+I'm an AI/ML Engineer interested in developing machine learning solutions, natural language processing systems, and end-to-end ML infrastructure.
 
-- 🤖 Working with Machine Learning and Natural Language Processing.
+- 🤖 Experience in Machine Learning and Natural Language Processing.
 - 🧠 Interested in anomaly detection, time-series analysis, and model evaluation.
-- ⚙️ Building MLOps pipelines with Docker, MLflow, and Apache Airflow.
-- 🔬 Exploring research-driven approaches to machine learning.
-- 📚 Continuously learning and developing production-oriented AI solutions.
+- ⚙️ Building and experimenting with ML pipelines using Docker, MLflow, and Apache Airflow.
+- 🔬 Interested in research-driven and reproducible machine learning.
+- 💻 Working with Python, APIs, data pipelines, and Linux-based environments.
 
 ---
 
-### 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Languages & Core**
-- Python
-- SQL
-- C++
+### Programming Languages
 
-**Machine Learning & AI**
-- Scikit-learn
-- TensorFlow / Keras
-- NLP
-- Transformers
-- Hugging Face
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,bash" alt="Python, C++, Bash">
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+</p>
 
-**MLOps & Engineering**
-- Docker
-- MLflow
-- Apache Airflow
-- FastAPI
-- Git & GitHub Actions
-- Linux
+### Machine Learning & AI
 
-**Data & Infrastructure**
-- Pandas
-- NumPy
-- Matplotlib
-- ClickHouse
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face">
+  <img src="https://img.shields.io/badge/NLP-4051B5?style=for-the-badge" alt="NLP">
+</p>
 
----
+### MLOps & DevOps
 
-### 🚀 Featured Projects
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux" alt="Docker, Git, GitHub Actions, Linux">
+  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow">
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow">
+</p>
 
-**⭐ Starling — Time-Series Anomaly Detection**
+### Backend & Data Engineering
 
-Research project investigating drift-aware retraining strategies for time-series anomaly detection using NASA telemetry datasets.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis" alt="FastAPI, PostgreSQL, Redis">
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse">
+</p>
 
-Technologies: Python, Scikit-learn, MLflow, Statistical Testing.
+### Data Science
 
-Repository: [Starling](https://github.com/mhmd-81/Starling)
-
-**⚙️ MLOps Pipeline**
-
-An end-to-end machine learning pipeline covering model training, experiment tracking, workflow orchestration, containerization, and automated testing.
-
-Technologies: Python, Docker, MLflow, Airflow, GitHub Actions.
-
-Repository: [MLOps](https://github.com/mhmd-81/mlops)
-
-**🔄 Airflow DAGs**
-
-A centralized collection of Apache Airflow workflows for data engineering, ETL, and MLOps automation.
-
-Repository: [Airflow DAGs](https://github.com/mhmd-81/airflow-dags)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" alt="NumPy, Pandas, Matplotlib">
+</p>
 
 ---
 
-### 📊 GitHub Statistics
+## 🚀 Featured Projects
+
+### ⭐ [Starling — Time-Series Anomaly Detection](https://github.com/mhmd-81/Starling)
+
+A research-oriented project for evaluating time-series anomaly detection and retraining strategies, including drift-aware approaches, using NASA telemetry datasets.
+
+**Focus:** Anomaly Detection · Time Series · Concept Drift · Model Evaluation
+
+### ⚙️ [MLOps Pipeline](https://github.com/mhmd-81/mlops)
+
+An end-to-end learning and engineering project exploring machine learning workflows, experiment tracking, orchestration, containerization, and automated testing.
+
+**Technologies:** Python · Docker · MLflow · Apache Airflow · GitHub Actions
+
+### 🔄 [Airflow DAGs](https://github.com/mhmd-81/airflow-dags)
+
+A collection of Apache Airflow workflows for learning and implementing workflow orchestration and data pipeline automation.
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mhmd-81&show_icons=true&theme=github_dark&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmd-81&layout=compact&theme=github_dark&hide_border=true" height="165"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mhmd-81&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmd-81&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages">
 </p>
 
 ---
