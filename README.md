@@ -55,14 +55,18 @@ I'm an AI/ML Engineer interested in developing machine learning solutions, natur
 ### Backend & Data Engineering
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis" alt="FastAPI, PostgreSQL, Redis">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
   <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" alt="ClickHouse">
 </p>
 
-### Data Science
+### Data Science & Analysis
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" alt="NumPy, Pandas, Matplotlib">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib">
 </p>
 
 ---
